@@ -1,0 +1,6 @@
+{
+  "name": "FinFlow",
+  "description": "Offline-first mobile fintech PWA with SQLite WASM Web Worker ledger, instant transfers, budgets, savings goals, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
